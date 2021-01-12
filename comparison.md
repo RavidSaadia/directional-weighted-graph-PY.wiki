@@ -17,7 +17,7 @@ the java runtimes are taken from our last java assignment, the python runtimes a
 
 The computer details:
 intel(R) core(TM) i7-8565U CPU @
-1.80 GHz  1.99 GHz
+>1.80 GHz  1.99 GHz
 8 GB RAM  
 windows 64 bit 
  
