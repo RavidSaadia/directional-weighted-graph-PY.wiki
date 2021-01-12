@@ -13,3 +13,11 @@ the java runtimes are taken from our last java assignment, the python runtimes a
 > |G_10000_80000_1|0.248|0.144|0.054||0.2636|0.3112|0.0474||0|-|0.108|
 > |G_20000_160000_1|0.387|0.379|0.129||0.8145|0.7708|0.1152||0|-|0.1616|
 > |G_30000_240000_1|0.782|0.685|0.261||1.8027|1.4144|0.1420||0|-|0.3341|
+
+
+The computer details:
+intel(R) core(TM) i7-8565U CPU @ 1.80GHz  1.99GHz
+8 GB RAM  
+windows 64 bit 
+ 
+
